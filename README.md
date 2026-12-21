@@ -24,7 +24,7 @@ Copy the pieces you need into your Windows and WSL environments:
 
 Contributions Welcome! You can contribute in the following ways.
 
-- Create an Issue - Propose a new feature. Report a bug.
+- Create an Issue - [Propose a new feature](https://github.com/fathulfahmy/dotfiles-wsl/issues/new?template=feature-request.yml). [Report a bug](https://github.com/fathulfahmy/dotfiles-wsl/issues/new?template=bug-report.yml).
 - Share - Share your thoughts on blog, social media, and others.
 - Sponsor - Support the maintainers through GitHub Sponsors: [@fathulfahmy](https://github.com/sponsors/fathulfahmy).
 
@@ -36,7 +36,7 @@ Thanks to [all contributors](https://github.com/fathulfahmy/dotfiles-wsl/graphs/
 
 ## Authors
 
-Fathul Fahmy https://github.com/fathulfahmy
+[Fathul Fahmy](https://github.com/fathulfahmy)
 
 ## License
 
